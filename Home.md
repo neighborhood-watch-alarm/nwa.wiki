@@ -4,9 +4,4 @@ If you would like to contribute to the development of NWA, this wiki has some us
 
 If you are new to NWA, you can look for Issues labeled 'good first issue'.
 
-1. [Alarm System](1-Alarm-System)
-   1. [Server](1.1-Server)
-   1. [Alarms](1.2-Alarms)
-   1. [System Communication](1.3-Communication)
-1. [Website](2-Website)
-   1. [Installation Guides](2.1-Installation-Guides)
+Please see the side bar on the right for pages on the alarm system and the website.
