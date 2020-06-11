@@ -4,4 +4,4 @@ If you would like to contribute to the development of NWA, this wiki has some us
 
 If you are new to NWA, you can look for Issues labeled 'good first issue'.
 
-Please see the side bar on the right for pages on the alarm system and the website.
+Please see the side bar (on the right) for pages on the alarm system and the website.
